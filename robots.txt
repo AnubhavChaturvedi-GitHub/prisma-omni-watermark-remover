@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO(deploy): add your sitemap once the domain is set, e.g.
+# Sitemap: https://your-domain.com/sitemap.xml

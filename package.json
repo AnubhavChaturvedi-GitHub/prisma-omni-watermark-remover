@@ -1,0 +1,14 @@
+{
+  "name": "prisma-omni-watermark-remover",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Private, in-browser AI-video watermark remover. Static site — no backend, no build, no env vars.",
+  "scripts": {
+    "dev": "npx --yes serve -l 8012 .",
+    "start": "npx --yes serve -l 8012 ."
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}

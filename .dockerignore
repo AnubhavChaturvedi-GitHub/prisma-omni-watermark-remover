@@ -1,0 +1,11 @@
+.git
+.gitignore
+node_modules
+*.md
+Dockerfile
+.dockerignore
+.vercel
+.netlify
+.wrangler
+*.log
+.DS_Store

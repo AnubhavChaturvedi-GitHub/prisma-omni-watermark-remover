@@ -1,0 +1,6 @@
+# Netlify — static site, no build step.
+[build]
+  publish = "."
+  command = ""
+
+# Caching/headers also live in ./_headers (used by Netlify and Cloudflare Pages).
